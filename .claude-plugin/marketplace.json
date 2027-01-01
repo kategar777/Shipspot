@@ -1,0 +1,6 @@
+{
+  "name": "shipspot",
+  "owner": { "name": "Kategar" },
+  "description": "Shipspot: host your project on your own domain with Claude.",
+  "plugins": [{ "name": "shipspot", "source": "./" }]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "shipspot",
+  "version": "0.1.0",
+  "description": "Give Claude a domain and it hosts your project on the service, or two services, you choose.",
+  "author": { "name": "Kategar" },
+  "userConfig": {
+    "service": {
+      "type": "string",
+      "title": "Hosting service",
+      "description": "One service for everything (for example Netlify), or the frontend service if you use two.",
+      "required": true
+    },
+    "backend_service": {
+      "type": "string",
+      "title": "Backend service (optional)",
+      "description": "A second service for the backend (for example Cloudflare). Leave empty to use one service for everything."
+    }
+  }
+}
